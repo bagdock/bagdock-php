@@ -71,7 +71,7 @@ class Bagdock
             'headers' => [
                 'Authorization' => "Bearer {$this->resolveToken()}",
                 'Content-Type' => 'application/json',
-                'User-Agent' => 'bagdock-php/0.1.0',
+                'User-Agent' => 'bagdock-php/0.2.0',
             ],
         ]);
 
